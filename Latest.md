@@ -1,13 +1,13 @@
 # Latest Autobuilds
 
-[linux64-nonfree-6.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2023-08-08-13-30/ffmpeg-n6.0-32-gd4a7a6e7fa-linux64-nonfree-6.0.tar.xz)
+[linux64-nonfree-6.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2023-08-09-13-33/ffmpeg-n6.0-34-g3d5edb89e7-linux64-nonfree-6.0.tar.xz)
 
-[linux64-nonfree-shared-6.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2023-08-08-13-30/ffmpeg-n6.0-32-gd4a7a6e7fa-linux64-nonfree-shared-6.0.tar.xz)
+[linux64-nonfree-shared-6.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2023-08-09-13-33/ffmpeg-n6.0-34-g3d5edb89e7-linux64-nonfree-shared-6.0.tar.xz)
 
-[linuxarm64-nonfree-6.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2023-08-08-13-30/ffmpeg-n6.0-32-gd4a7a6e7fa-linuxarm64-nonfree-6.0.tar.xz)
+[linuxarm64-nonfree-6.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2023-08-09-13-33/ffmpeg-n6.0-34-g3d5edb89e7-linuxarm64-nonfree-6.0.tar.xz)
 
-[linuxarm64-nonfree-shared-6.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2023-08-08-13-30/ffmpeg-n6.0-32-gd4a7a6e7fa-linuxarm64-nonfree-shared-6.0.tar.xz)
+[linuxarm64-nonfree-shared-6.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2023-08-09-13-33/ffmpeg-n6.0-34-g3d5edb89e7-linuxarm64-nonfree-shared-6.0.tar.xz)
 
-[win64-nonfree-6.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2023-08-08-13-30/ffmpeg-n6.0-32-gd4a7a6e7fa-win64-nonfree-6.0.zip)
+[win64-nonfree-6.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2023-08-09-13-33/ffmpeg-n6.0-34-g3d5edb89e7-win64-nonfree-6.0.zip)
 
-[win64-nonfree-shared-6.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2023-08-08-13-30/ffmpeg-n6.0-32-gd4a7a6e7fa-win64-nonfree-shared-6.0.zip)
+[win64-nonfree-shared-6.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2023-08-09-13-33/ffmpeg-n6.0-34-g3d5edb89e7-win64-nonfree-shared-6.0.zip)
