@@ -1,241 +1,241 @@
 # Latest Autobuilds
 
-[linux64-gpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linux64-gpl-4.4.tar.xz)
+[linux64-gpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linux64-gpl-4.4.tar.xz)
 
-[linux64-gpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linux64-gpl-8.1.tar.xz)
+[linux64-gpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linux64-gpl-8.1.tar.xz)
 
-[linux64-gpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linux64-gpl-9.0.tar.xz)
+[linux64-gpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linux64-gpl-9.0.tar.xz)
 
-[linux64-gpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linux64-gpl-shared-4.4.tar.xz)
+[linux64-gpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linux64-gpl-shared-4.4.tar.xz)
 
-[linux64-gpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linux64-gpl-shared-8.1.tar.xz)
+[linux64-gpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linux64-gpl-shared-8.1.tar.xz)
 
-[linux64-gpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linux64-gpl-shared-9.0.tar.xz)
+[linux64-gpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linux64-gpl-shared-9.0.tar.xz)
 
-[linux64-gpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linux64-gpl-shared.tar.xz)
+[linux64-gpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linux64-gpl-shared.tar.xz)
 
-[linux64-gpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linux64-gpl.tar.xz)
+[linux64-gpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linux64-gpl.tar.xz)
 
-[linux64-lgpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linux64-lgpl-4.4.tar.xz)
+[linux64-lgpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linux64-lgpl-4.4.tar.xz)
 
-[linux64-lgpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linux64-lgpl-8.1.tar.xz)
+[linux64-lgpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linux64-lgpl-8.1.tar.xz)
 
-[linux64-lgpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linux64-lgpl-9.0.tar.xz)
+[linux64-lgpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linux64-lgpl-9.0.tar.xz)
 
-[linux64-lgpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linux64-lgpl-shared-4.4.tar.xz)
+[linux64-lgpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linux64-lgpl-shared-4.4.tar.xz)
 
-[linux64-lgpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linux64-lgpl-shared-8.1.tar.xz)
+[linux64-lgpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linux64-lgpl-shared-8.1.tar.xz)
 
-[linux64-lgpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linux64-lgpl-shared-9.0.tar.xz)
+[linux64-lgpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linux64-lgpl-shared-9.0.tar.xz)
 
-[linux64-lgpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linux64-lgpl-shared.tar.xz)
+[linux64-lgpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linux64-lgpl-shared.tar.xz)
 
-[linux64-lgpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linux64-lgpl.tar.xz)
+[linux64-lgpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linux64-lgpl.tar.xz)
 
-[linux64-nonfree-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linux64-nonfree-4.4.tar.xz)
+[linux64-nonfree-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linux64-nonfree-4.4.tar.xz)
 
-[linux64-nonfree-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linux64-nonfree-8.1.tar.xz)
+[linux64-nonfree-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linux64-nonfree-8.1.tar.xz)
 
-[linux64-nonfree-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linux64-nonfree-9.0.tar.xz)
+[linux64-nonfree-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linux64-nonfree-9.0.tar.xz)
 
-[linux64-nonfree-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linux64-nonfree-shared-4.4.tar.xz)
+[linux64-nonfree-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linux64-nonfree-shared-4.4.tar.xz)
 
-[linux64-nonfree-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linux64-nonfree-shared-8.1.tar.xz)
+[linux64-nonfree-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linux64-nonfree-shared-8.1.tar.xz)
 
-[linux64-nonfree-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linux64-nonfree-shared-9.0.tar.xz)
+[linux64-nonfree-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linux64-nonfree-shared-9.0.tar.xz)
 
-[linux64-nonfree-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linux64-nonfree-shared.tar.xz)
+[linux64-nonfree-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linux64-nonfree-shared.tar.xz)
 
-[linux64-nonfree](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linux64-nonfree.tar.xz)
+[linux64-nonfree](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linux64-nonfree.tar.xz)
 
-[linuxarm64-gpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linuxarm64-gpl-4.4.tar.xz)
+[linuxarm64-gpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linuxarm64-gpl-4.4.tar.xz)
 
-[linuxarm64-gpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linuxarm64-gpl-8.1.tar.xz)
+[linuxarm64-gpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linuxarm64-gpl-8.1.tar.xz)
 
-[linuxarm64-gpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linuxarm64-gpl-9.0.tar.xz)
+[linuxarm64-gpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linuxarm64-gpl-9.0.tar.xz)
 
-[linuxarm64-gpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linuxarm64-gpl-shared-4.4.tar.xz)
+[linuxarm64-gpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linuxarm64-gpl-shared-4.4.tar.xz)
 
-[linuxarm64-gpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linuxarm64-gpl-shared-8.1.tar.xz)
+[linuxarm64-gpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linuxarm64-gpl-shared-8.1.tar.xz)
 
-[linuxarm64-gpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linuxarm64-gpl-shared-9.0.tar.xz)
+[linuxarm64-gpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linuxarm64-gpl-shared-9.0.tar.xz)
 
-[linuxarm64-gpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linuxarm64-gpl-shared.tar.xz)
+[linuxarm64-gpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linuxarm64-gpl-shared.tar.xz)
 
-[linuxarm64-gpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linuxarm64-gpl.tar.xz)
+[linuxarm64-gpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linuxarm64-gpl.tar.xz)
 
-[linuxarm64-lgpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linuxarm64-lgpl-4.4.tar.xz)
+[linuxarm64-lgpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linuxarm64-lgpl-4.4.tar.xz)
 
-[linuxarm64-lgpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linuxarm64-lgpl-8.1.tar.xz)
+[linuxarm64-lgpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linuxarm64-lgpl-8.1.tar.xz)
 
-[linuxarm64-lgpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linuxarm64-lgpl-9.0.tar.xz)
+[linuxarm64-lgpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linuxarm64-lgpl-9.0.tar.xz)
 
-[linuxarm64-lgpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linuxarm64-lgpl-shared-4.4.tar.xz)
+[linuxarm64-lgpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linuxarm64-lgpl-shared-4.4.tar.xz)
 
-[linuxarm64-lgpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linuxarm64-lgpl-shared-8.1.tar.xz)
+[linuxarm64-lgpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linuxarm64-lgpl-shared-8.1.tar.xz)
 
-[linuxarm64-lgpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linuxarm64-lgpl-shared-9.0.tar.xz)
+[linuxarm64-lgpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linuxarm64-lgpl-shared-9.0.tar.xz)
 
-[linuxarm64-lgpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linuxarm64-lgpl-shared.tar.xz)
+[linuxarm64-lgpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linuxarm64-lgpl-shared.tar.xz)
 
-[linuxarm64-lgpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linuxarm64-lgpl.tar.xz)
+[linuxarm64-lgpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linuxarm64-lgpl.tar.xz)
 
-[linuxarm64-nonfree-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linuxarm64-nonfree-4.4.tar.xz)
+[linuxarm64-nonfree-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linuxarm64-nonfree-4.4.tar.xz)
 
-[linuxarm64-nonfree-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linuxarm64-nonfree-8.1.tar.xz)
+[linuxarm64-nonfree-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linuxarm64-nonfree-8.1.tar.xz)
 
-[linuxarm64-nonfree-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linuxarm64-nonfree-9.0.tar.xz)
+[linuxarm64-nonfree-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linuxarm64-nonfree-9.0.tar.xz)
 
-[linuxarm64-nonfree-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linuxarm64-nonfree-shared-4.4.tar.xz)
+[linuxarm64-nonfree-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linuxarm64-nonfree-shared-4.4.tar.xz)
 
-[linuxarm64-nonfree-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linuxarm64-nonfree-shared-8.1.tar.xz)
+[linuxarm64-nonfree-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linuxarm64-nonfree-shared-8.1.tar.xz)
 
-[linuxarm64-nonfree-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linuxarm64-nonfree-shared-9.0.tar.xz)
+[linuxarm64-nonfree-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linuxarm64-nonfree-shared-9.0.tar.xz)
 
-[linuxarm64-nonfree-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linuxarm64-nonfree-shared.tar.xz)
+[linuxarm64-nonfree-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linuxarm64-nonfree-shared.tar.xz)
 
-[linuxarm64-nonfree](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linuxarm64-nonfree.tar.xz)
+[linuxarm64-nonfree](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linuxarm64-nonfree.tar.xz)
 
-[linuxriscv64-gpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linuxriscv64-gpl-4.4.tar.xz)
+[linuxriscv64-gpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linuxriscv64-gpl-4.4.tar.xz)
 
-[linuxriscv64-gpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linuxriscv64-gpl-8.1.tar.xz)
+[linuxriscv64-gpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linuxriscv64-gpl-8.1.tar.xz)
 
-[linuxriscv64-gpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linuxriscv64-gpl-9.0.tar.xz)
+[linuxriscv64-gpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linuxriscv64-gpl-9.0.tar.xz)
 
-[linuxriscv64-gpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linuxriscv64-gpl-shared-4.4.tar.xz)
+[linuxriscv64-gpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linuxriscv64-gpl-shared-4.4.tar.xz)
 
-[linuxriscv64-gpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linuxriscv64-gpl-shared-8.1.tar.xz)
+[linuxriscv64-gpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linuxriscv64-gpl-shared-8.1.tar.xz)
 
-[linuxriscv64-gpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linuxriscv64-gpl-shared-9.0.tar.xz)
+[linuxriscv64-gpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linuxriscv64-gpl-shared-9.0.tar.xz)
 
-[linuxriscv64-gpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linuxriscv64-gpl-shared.tar.xz)
+[linuxriscv64-gpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linuxriscv64-gpl-shared.tar.xz)
 
-[linuxriscv64-gpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linuxriscv64-gpl.tar.xz)
+[linuxriscv64-gpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linuxriscv64-gpl.tar.xz)
 
-[linuxriscv64-lgpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linuxriscv64-lgpl-4.4.tar.xz)
+[linuxriscv64-lgpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linuxriscv64-lgpl-4.4.tar.xz)
 
-[linuxriscv64-lgpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linuxriscv64-lgpl-8.1.tar.xz)
+[linuxriscv64-lgpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linuxriscv64-lgpl-8.1.tar.xz)
 
-[linuxriscv64-lgpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linuxriscv64-lgpl-9.0.tar.xz)
+[linuxriscv64-lgpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linuxriscv64-lgpl-9.0.tar.xz)
 
-[linuxriscv64-lgpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linuxriscv64-lgpl-shared-4.4.tar.xz)
+[linuxriscv64-lgpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linuxriscv64-lgpl-shared-4.4.tar.xz)
 
-[linuxriscv64-lgpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linuxriscv64-lgpl-shared-8.1.tar.xz)
+[linuxriscv64-lgpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linuxriscv64-lgpl-shared-8.1.tar.xz)
 
-[linuxriscv64-lgpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linuxriscv64-lgpl-shared-9.0.tar.xz)
+[linuxriscv64-lgpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linuxriscv64-lgpl-shared-9.0.tar.xz)
 
-[linuxriscv64-lgpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linuxriscv64-lgpl-shared.tar.xz)
+[linuxriscv64-lgpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linuxriscv64-lgpl-shared.tar.xz)
 
-[linuxriscv64-lgpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linuxriscv64-lgpl.tar.xz)
+[linuxriscv64-lgpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linuxriscv64-lgpl.tar.xz)
 
-[linuxriscv64-nonfree-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linuxriscv64-nonfree-4.4.tar.xz)
+[linuxriscv64-nonfree-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linuxriscv64-nonfree-4.4.tar.xz)
 
-[linuxriscv64-nonfree-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linuxriscv64-nonfree-8.1.tar.xz)
+[linuxriscv64-nonfree-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linuxriscv64-nonfree-8.1.tar.xz)
 
-[linuxriscv64-nonfree-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linuxriscv64-nonfree-9.0.tar.xz)
+[linuxriscv64-nonfree-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linuxriscv64-nonfree-9.0.tar.xz)
 
-[linuxriscv64-nonfree-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-linuxriscv64-nonfree-shared-4.4.tar.xz)
+[linuxriscv64-nonfree-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-linuxriscv64-nonfree-shared-4.4.tar.xz)
 
-[linuxriscv64-nonfree-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-linuxriscv64-nonfree-shared-8.1.tar.xz)
+[linuxriscv64-nonfree-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-linuxriscv64-nonfree-shared-8.1.tar.xz)
 
-[linuxriscv64-nonfree-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-linuxriscv64-nonfree-shared-9.0.tar.xz)
+[linuxriscv64-nonfree-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-linuxriscv64-nonfree-shared-9.0.tar.xz)
 
-[linuxriscv64-nonfree-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linuxriscv64-nonfree-shared.tar.xz)
+[linuxriscv64-nonfree-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linuxriscv64-nonfree-shared.tar.xz)
 
-[linuxriscv64-nonfree](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-linuxriscv64-nonfree.tar.xz)
+[linuxriscv64-nonfree](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-linuxriscv64-nonfree.tar.xz)
 
-[win64-gpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-win64-gpl-4.4.zip)
+[win64-gpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-win64-gpl-4.4.zip)
 
-[win64-gpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-win64-gpl-8.1.zip)
+[win64-gpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-win64-gpl-8.1.zip)
 
-[win64-gpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-win64-gpl-9.0.zip)
+[win64-gpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-win64-gpl-9.0.zip)
 
-[win64-gpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-win64-gpl-shared-4.4.zip)
+[win64-gpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-win64-gpl-shared-4.4.zip)
 
-[win64-gpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-win64-gpl-shared-8.1.zip)
+[win64-gpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-win64-gpl-shared-8.1.zip)
 
-[win64-gpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-win64-gpl-shared-9.0.zip)
+[win64-gpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-win64-gpl-shared-9.0.zip)
 
-[win64-gpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-win64-gpl-shared.zip)
+[win64-gpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-win64-gpl-shared.zip)
 
-[win64-gpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-win64-gpl.zip)
+[win64-gpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-win64-gpl.zip)
 
-[win64-lgpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-win64-lgpl-4.4.zip)
+[win64-lgpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-win64-lgpl-4.4.zip)
 
-[win64-lgpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-win64-lgpl-8.1.zip)
+[win64-lgpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-win64-lgpl-8.1.zip)
 
-[win64-lgpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-win64-lgpl-9.0.zip)
+[win64-lgpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-win64-lgpl-9.0.zip)
 
-[win64-lgpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-win64-lgpl-shared-4.4.zip)
+[win64-lgpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-win64-lgpl-shared-4.4.zip)
 
-[win64-lgpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-win64-lgpl-shared-8.1.zip)
+[win64-lgpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-win64-lgpl-shared-8.1.zip)
 
-[win64-lgpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-win64-lgpl-shared-9.0.zip)
+[win64-lgpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-win64-lgpl-shared-9.0.zip)
 
-[win64-lgpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-win64-lgpl-shared.zip)
+[win64-lgpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-win64-lgpl-shared.zip)
 
-[win64-lgpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-win64-lgpl.zip)
+[win64-lgpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-win64-lgpl.zip)
 
-[win64-nonfree-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-win64-nonfree-4.4.zip)
+[win64-nonfree-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-win64-nonfree-4.4.zip)
 
-[win64-nonfree-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-win64-nonfree-8.1.zip)
+[win64-nonfree-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-win64-nonfree-8.1.zip)
 
-[win64-nonfree-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-win64-nonfree-9.0.zip)
+[win64-nonfree-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-win64-nonfree-9.0.zip)
 
-[win64-nonfree-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-win64-nonfree-shared-4.4.zip)
+[win64-nonfree-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-win64-nonfree-shared-4.4.zip)
 
-[win64-nonfree-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-win64-nonfree-shared-8.1.zip)
+[win64-nonfree-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-win64-nonfree-shared-8.1.zip)
 
-[win64-nonfree-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-win64-nonfree-shared-9.0.zip)
+[win64-nonfree-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-win64-nonfree-shared-9.0.zip)
 
-[win64-nonfree-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-win64-nonfree-shared.zip)
+[win64-nonfree-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-win64-nonfree-shared.zip)
 
-[win64-nonfree](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-win64-nonfree.zip)
+[win64-nonfree](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-win64-nonfree.zip)
 
-[winarm64-gpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-winarm64-gpl-4.4.zip)
+[winarm64-gpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-winarm64-gpl-4.4.zip)
 
-[winarm64-gpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-winarm64-gpl-8.1.zip)
+[winarm64-gpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-winarm64-gpl-8.1.zip)
 
-[winarm64-gpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-winarm64-gpl-9.0.zip)
+[winarm64-gpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-winarm64-gpl-9.0.zip)
 
-[winarm64-gpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-winarm64-gpl-shared-4.4.zip)
+[winarm64-gpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-winarm64-gpl-shared-4.4.zip)
 
-[winarm64-gpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-winarm64-gpl-shared-8.1.zip)
+[winarm64-gpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-winarm64-gpl-shared-8.1.zip)
 
-[winarm64-gpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-winarm64-gpl-shared-9.0.zip)
+[winarm64-gpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-winarm64-gpl-shared-9.0.zip)
 
-[winarm64-gpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-winarm64-gpl-shared.zip)
+[winarm64-gpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-winarm64-gpl-shared.zip)
 
-[winarm64-gpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-winarm64-gpl.zip)
+[winarm64-gpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-winarm64-gpl.zip)
 
-[winarm64-lgpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-winarm64-lgpl-4.4.zip)
+[winarm64-lgpl-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-winarm64-lgpl-4.4.zip)
 
-[winarm64-lgpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-winarm64-lgpl-8.1.zip)
+[winarm64-lgpl-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-winarm64-lgpl-8.1.zip)
 
-[winarm64-lgpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-winarm64-lgpl-9.0.zip)
+[winarm64-lgpl-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-winarm64-lgpl-9.0.zip)
 
-[winarm64-lgpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-winarm64-lgpl-shared-4.4.zip)
+[winarm64-lgpl-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-winarm64-lgpl-shared-4.4.zip)
 
-[winarm64-lgpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-winarm64-lgpl-shared-8.1.zip)
+[winarm64-lgpl-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-winarm64-lgpl-shared-8.1.zip)
 
-[winarm64-lgpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-winarm64-lgpl-shared-9.0.zip)
+[winarm64-lgpl-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-winarm64-lgpl-shared-9.0.zip)
 
-[winarm64-lgpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-winarm64-lgpl-shared.zip)
+[winarm64-lgpl-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-winarm64-lgpl-shared.zip)
 
-[winarm64-lgpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-winarm64-lgpl.zip)
+[winarm64-lgpl](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-winarm64-lgpl.zip)
 
-[winarm64-nonfree-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-winarm64-nonfree-4.4.zip)
+[winarm64-nonfree-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-winarm64-nonfree-4.4.zip)
 
-[winarm64-nonfree-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-winarm64-nonfree-8.1.zip)
+[winarm64-nonfree-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-winarm64-nonfree-8.1.zip)
 
-[winarm64-nonfree-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-winarm64-nonfree-9.0.zip)
+[winarm64-nonfree-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-winarm64-nonfree-9.0.zip)
 
-[winarm64-nonfree-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n4.4.8-5-g241fe64940-winarm64-nonfree-shared-4.4.zip)
+[winarm64-nonfree-shared-4.4](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n4.4.9-winarm64-nonfree-shared-4.4.zip)
 
-[winarm64-nonfree-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n8.1.4-winarm64-nonfree-shared-8.1.zip)
+[winarm64-nonfree-shared-8.1](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n8.1.4-winarm64-nonfree-shared-8.1.zip)
 
-[winarm64-nonfree-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-n9.0.3-1-g968749fb26-winarm64-nonfree-shared-9.0.zip)
+[winarm64-nonfree-shared-9.0](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-n9.0.3-1-g968749fb26-winarm64-nonfree-shared-9.0.zip)
 
-[winarm64-nonfree-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-winarm64-nonfree-shared.zip)
+[winarm64-nonfree-shared](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-winarm64-nonfree-shared.zip)
 
-[winarm64-nonfree](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-01-00-14/ffmpeg-N-129419-gf45a79f629-winarm64-nonfree.zip)
+[winarm64-nonfree](https://github.com/abrar71/FFmpeg-Builds/releases/download/autobuild-2026-12-03-13-45/ffmpeg-N-129473-g979c397ce7-winarm64-nonfree.zip)
